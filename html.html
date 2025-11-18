@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conversor de Monedas API</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Conversor de Monedas con ExchangeRate API</h1>
+
+    <p>Esta herramienta convierte un monto en dólares (USD) a Guaraníes (PYG), Pesos Argentinos (ARS) y Reales (BRL) usando la API de ExchangeRate.</p>
+
+    <div class="container">
+        <input id="usdInput" type="number" placeholder="Ingrese monto en USD">
+        <button onclick="convertir()">Convertir</button>
+
+        <div id="resultado" class="resultado"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
